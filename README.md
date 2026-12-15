@@ -1,75 +1,28 @@
-# Sudip Bhandari | Personal Portfolio
+# Sudip Bhandari — portfolio
 
-![Sudip Bhandari | Personal Portfolio](public/profile.webp)
-
-Portfolio of Sudip Bhandari
-
-## Demo
-
-View a live demo of [Sudip Bhandari](https://Sudip Bhandari-template.netlify.app/)
-
-
-Run the following command in your terminal
+Next.js 16 (App Router) + TypeScript + Tailwind 4. All content lives in `lib/data.ts`.
 
 ```bash
-pnpm install
+npm install
+npm run dev        # http://localhost:3000
+npm run build && npm start
 ```
 
-Once the packages are installed you are ready to run astro. Astro comes with a built-in development server that has everything you need for project development. The astro dev command will start the local development server so that you can see your new website in action for the very first time.
+## Before deploying
+
+Set your production origin so canonical URLs, the sitemap, robots.txt, OG tags and JSON-LD point at it:
 
 ```bash
-pnpm run dev
-```
-## Tech Stack
-
-- [Astro](https://astro.build)
-- [tailwindcss](https://tailwindcss.com/)
-- [DaisyUI](https://daisyui.com/)
-
-## Project Structure
-
-```php
-├── src/
-│   ├── components/
-│   │   ├── cv/
-│   │   │   ├── TimeLine
-│   │   ├── BaseHead.astro
-│   │   ├── Card.astro
-│   │   ├── Footer.astro
-│   │   ├── Header.astro
-│   │   └── HorizontalCard.astro
-│   │   └── SideBar.astro
-│   │   └── SideBarMenu.astro
-│   │   └── SideBarFooter.astro
-│   ├── content/
-│   │   ├── blog/
-│   │   │   ├── post1.md
-│   │   │   ├── post2.md
-│   │   │   └── post3.md
-│   │   ├── store/
-│   │   │   ├── item1.md
-│   │   │   ├── item2.md
-│   ├── layouts/
-│   │   └── BaseLayout.astro
-│   │   └── PostLayout.astro
-│   └── pages/
-│   │   ├── blog/
-│   │   │   ├── [...page].astro
-│   │   │   ├── [slug].astro
-│   │   └── cv.astro
-│   │   └── index.astro
-│   │   └── projects.astro
-│   │   └── rss.xml.js
-│   ├── styles/
-│   │   └── global.css
-│   └── config.ts
-├── public/
-│   ├── favicon.svg
-│   └── profile.webp
-│   └── social_img.webp
-├── astro.config.mjs
-├── tailwind.config.cjs
-├── package.json
-└── tsconfig.json
+NEXT_PUBLIC_SITE_URL=https://your-domain.com
 ```
 
+On Vercel, `VERCEL_PROJECT_PRODUCTION_URL` is used automatically when this isn't set.
+
+## Layout
+
+- `lib/data.ts` — profile, experience, projects, skills, education (from the CV)
+- `lib/route.ts`, `lib/telemetry.ts` — Kathmandu–Pokhara route geometry and the simulated trip clock shared by the 3D scene and the event feed
+- `components/canvas` — R3F route scene (loaded on first interaction, only on capable devices) and its SVG fallback
+- `components/sections` — page sections
+- `components/ui` — command palette (⌘K / Ctrl K), magnetic buttons, cursor, reveal headings
+- `public/sudip-bhandari-resume.pdf` — the downloadable résumé; replace it to update
