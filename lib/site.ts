@@ -13,7 +13,7 @@ export const siteUrl = (
       : "http://localhost:3000")
 ).replace(/\/$/, "");
 
-export const siteTitle = `${profile.name} — ${profile.role}, ${profile.focus}`;
+export const siteTitle = `${profile.name} — Senior Backend Engineer in Nepal`;
 
 export function jsonLd() {
   const personId = `${siteUrl}/#person`;
@@ -29,7 +29,7 @@ export function jsonLd() {
         description: profile.seoDescription,
         url: siteUrl,
         email: `mailto:${profile.email}`,
-        image: `${siteUrl}/opengraph-image`,
+        image: `${siteUrl}${profile.avatar}`,
         address: {
           "@type": "PostalAddress",
           addressLocality: profile.locality,
@@ -54,6 +54,14 @@ export function jsonLd() {
           "Event-driven architecture",
         ],
         sameAs: [profile.socials.github, profile.socials.linkedin],
+        knowsLanguage: ["en", "ne"],
+        nationality: { "@type": "Country", name: "Nepal" },
+        hasOccupation: {
+          "@type": "Occupation",
+          name: "Senior Software Engineer",
+          occupationLocation: { "@type": "City", name: "Kathmandu" },
+          skills: "PHP, Laravel, Go, Node.js, PostgreSQL, PostGIS, Redis, NATS JetStream, AWS ECS Fargate, Docker, Kubernetes",
+        },
       },
       {
         "@type": "WebSite",
@@ -71,6 +79,9 @@ export function jsonLd() {
         name: siteTitle,
         isPartOf: { "@id": websiteId },
         mainEntity: { "@id": personId },
+        about: { "@id": personId },
+        inLanguage: "en",
+        datePublished: "2026-12-15",
         dateModified: "2026-12-15",
       },
     ],

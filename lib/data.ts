@@ -13,6 +13,7 @@ export const profile = {
   timezone: "Asia/Kathmandu",
   yearsExperience: 7,
   email: "sudip.official99@gmail.com",
+  avatar: "/profile.png",
   resume: "/sudip-bhandari-resume.pdf",
   socials: {
     github: "https://github.com/bsudip99",
@@ -24,7 +25,7 @@ export const profile = {
   summary:
     "Most of my work is REST API design, PostgreSQL and MySQL schemas, indexing and production migrations, Redis, background jobs and event-driven systems. I own services from the first design sketch to the incident channel, and I work daily with AI coding agents: I split problems into agent-sized tasks, write the rules and approval gates they work under, and check what they produce against the code, raw logs and real data before it ships.",
   seoDescription:
-    "Sudip Bhandari is a senior backend engineer in Kathmandu, Nepal with 7+ years in PHP/Laravel, Go and Node.js, building real-time tracking, event-driven microservices and e-commerce integrations on AWS.",
+    "Sudip Bhandari is a senior backend engineer in Kathmandu, Nepal with 7+ years in Laravel, Go and Node.js, building real-time, event-driven systems on AWS.",
 } as const;
 
 export type Role = {

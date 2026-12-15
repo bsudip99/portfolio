@@ -96,9 +96,9 @@ export function Header() {
             type="button"
             onClick={openPalette}
             className="flex h-10 items-center gap-2 rounded-full border border-line px-3.5 text-sm text-muted transition-colors hover:border-line-strong hover:text-text"
-            aria-label="Open quick navigation"
             aria-keyshortcuts={mac ? "Meta+K" : "Control+K"}
           >
+            <span className="sr-only">Open quick navigation</span>
             <span className="md:hidden">Menu</span>
             <span className="hidden items-center gap-1 md:flex">
               {mac ? <Command className="size-3.5" aria-hidden /> : <span className="text-xs">Ctrl</span>}
